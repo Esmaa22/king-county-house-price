@@ -83,6 +83,8 @@ Uygulama Streamlit ile geliştirildi. Kullanıcı bölgeyi ve evin özelliklerin
 
 ## Kurulum
 
+Python 3.12 veya üzeri gereklidir.
+
 ```bash
 git clone https://github.com/Esmaa22/king-county-house-price.git
 cd king-county-house-price
@@ -122,6 +124,7 @@ Uygulama tarayıcıda `http://localhost:8501` adresinde açılır. Eğitilmiş m
 │   └── 02_model.ipynb         # Ön işleme ve modelleme
 ├── images/                    # README görselleri
 ├── .streamlit/config.toml     # Uygulama ayarları
+├── proje_raporu.pdf           # Proje raporu
 ├── requirements.txt
 └── README.md
 ```
