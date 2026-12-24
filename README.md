@@ -73,6 +73,14 @@ Uygulama Streamlit ile geliştirildi. Kullanıcı bölgeyi ve evin özelliklerin
 - Evin harita üzerindeki konumu
 - Modellerin karşılaştırması ("Model hakkında" sekmesi)
 
+**Fiyat tahmini sekmesi**
+
+![Fiyat tahmini sekmesi: form, tahmini fiyat ve fiyatı etkileyen özellikler](images/tahmin.png)
+
+**Model hakkında sekmesi**
+
+![Model hakkında sekmesi: modellerin hata karşılaştırması](images/model.png)
+
 ## Kurulum
 
 ```bash
@@ -112,6 +120,7 @@ Uygulama tarayıcıda `http://localhost:8501` adresinde açılır. Eğitilmiş m
 ├── notebooks/
 │   ├── 01_eda.ipynb           # Keşifsel veri analizi
 │   └── 02_model.ipynb         # Ön işleme ve modelleme
+├── images/                    # README görselleri
 ├── .streamlit/config.toml     # Uygulama ayarları
 ├── requirements.txt
 └── README.md
